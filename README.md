@@ -26,6 +26,8 @@ An original, transformative Codex Desktop pet inspired by the round-headed orang
   </tr>
 </table>
 
+The GIFs above are exported from the published pet on [Codex Pets](https://codex-pets.net/#/pets/yuantou-maodie), using the same verified spritesheet included in this repository.
+
 The `running` and `failed` rows use restrained, connected motion because Codex controls their playback timing. Custom `pet.json` files currently cannot override per-state frame durations.
 
 ## Full sprite preview
@@ -33,6 +35,13 @@ The `running` and `failed` rows use restrained, connected motion because Codex c
 ![Complete 8 by 11 contact sheet](previews/contact-sheet.png)
 
 The last two rows contain the 16 clockwise look directions:
+
+<table>
+  <tr>
+    <td align="center"><img src="previews/look-right-side.gif" width="160" alt="Right-side look directions"><br><b>Right side</b><br>Eight clockwise directions</td>
+    <td align="center"><img src="previews/look-left-side.gif" width="160" alt="Left-side look directions"><br><b>Left side</b><br>Eight clockwise directions</td>
+  </tr>
+</table>
 
 ![Sixteen look directions](previews/look-directions.png)
 

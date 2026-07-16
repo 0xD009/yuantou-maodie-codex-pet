@@ -26,6 +26,8 @@
   </tr>
 </table>
 
+以上 GIF 均从 [Codex Pets 上已发布的圆头猫爹](https://codex-pets.net/#/pets/yuantou-maodie) 导出，使用的正是本仓库中经过校验的同一份精灵图。
+
 `running` 和 `failed` 两行采用幅度较小、前后连贯的动作，因为播放时序由 Codex 客户端控制，目前无法通过自定义 `pet.json` 修改各状态的帧时长。
 
 ## 完整图集预览
@@ -33,6 +35,13 @@
 ![完整 8 × 11 图集预览](previews/contact-sheet.png)
 
 最后两行是顺时针排列的 16 个视线方向：
+
+<table>
+  <tr>
+    <td align="center"><img src="previews/look-right-side.gif" width="160" alt="右半圈视线动画"><br><b>右半圈</b><br>顺时针八个方向</td>
+    <td align="center"><img src="previews/look-left-side.gif" width="160" alt="左半圈视线动画"><br><b>左半圈</b><br>顺时针八个方向</td>
+  </tr>
+</table>
 
 ![16 个视线方向](previews/look-directions.png)
 
